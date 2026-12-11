@@ -1,0 +1,321 @@
+[
+  {
+    "_id": "id_ktbvg5emwl00n2o",
+    "id": "id_ktbvg5emwl00n2o",
+    "createdAt": "2026-11-17T18:01:04.464Z",
+    "updatedAt": "2026-11-17T18:01:04.464Z",
+    "actorId": "id_w9gjkdkmuwshezy",
+    "actorName": "System Administrator",
+    "actorRole": "ADMIN",
+    "action": "CREATE_USER",
+    "entityType": "USER",
+    "entityId": "id_0kllg50mwl00mzx",
+    "metadata": {
+      "email": "temp.delete.test@university.edu",
+      "capabilities": [
+        "FACULTY"
+      ]
+    },
+    "timestamp": "2026-11-17T18:01:04.464Z"
+  },
+  {
+    "_id": "id_jy33eh9mwl00njc",
+    "id": "id_jy33eh9mwl00njc",
+    "createdAt": "2026-11-17T18:01:05.064Z",
+    "updatedAt": "2026-11-17T18:01:05.064Z",
+    "actorId": "id_w9gjkdkmuwshezy",
+    "actorName": "System Administrator",
+    "actorRole": "ADMIN",
+    "action": "DELETE_USER",
+    "entityType": "USER",
+    "entityId": "id_0kllg50mwl00mzx",
+    "metadata": {
+      "deletedEmail": "temp.delete.test@university.edu",
+      "deletedName": "Temp Delete Test",
+      "capabilities": [
+        "FACULTY"
+      ]
+    },
+    "timestamp": "2026-11-17T18:01:05.064Z"
+  },
+  {
+    "_id": "id_vrvc8ysmxi22663",
+    "id": "id_vrvc8ysmxi22663",
+    "createdAt": "2026-12-10T21:14:38.907Z",
+    "updatedAt": "2026-12-10T21:14:38.907Z",
+    "actorId": "id_xrzlspmmxi1l9ub",
+    "actorName": "Sohaib Maqsood",
+    "actorRole": "STUDENT",
+    "action": "RUN_AI_PROPOSAL_ANALYSIS",
+    "entityType": "PROPOSAL_DRAFT",
+    "entityId": "draft",
+    "metadata": {
+      "title": "Autonomous Drone-Based Crop Disease Detection System",
+      "similarityScore": 0,
+      "riskLevel": "LOW"
+    },
+    "timestamp": "2026-12-10T21:14:38.907Z"
+  },
+  {
+    "_id": "id_6dl86ojmxi23hrk",
+    "id": "id_6dl86ojmxi23hrk",
+    "createdAt": "2026-12-10T21:15:40.592Z",
+    "updatedAt": "2026-12-10T21:15:40.592Z",
+    "actorId": "id_fkx85fhmxi1jb68",
+    "actorName": "Abdul Rehman",
+    "actorRole": "COORDINATOR",
+    "action": "UPLOAD_FYP_TEMPLATE",
+    "entityType": "TEMPLATE",
+    "entityId": "id_0pbqsbomxi23hij",
+    "batchId": "id_3bnlb9umxi1ii9q",
+    "metadata": {
+      "title": "Presenstation Template ",
+      "phaseCategory": "SEMESTER_7",
+      "fileName": "Abasyn - BSCS-SE-  FYP Topic Presentation - Template (1) (1).pptx"
+    },
+    "timestamp": "2026-12-10T21:15:40.592Z"
+  },
+  {
+    "_id": "id_prxrfhpmxi240dv",
+    "id": "id_prxrfhpmxi240dv",
+    "createdAt": "2026-12-10T21:16:04.723Z",
+    "updatedAt": "2026-12-10T21:16:04.723Z",
+    "actorId": "id_fkx85fhmxi1jb68",
+    "actorName": "Abdul Rehman",
+    "actorRole": "COORDINATOR",
+    "action": "UPLOAD_FYP_TEMPLATE",
+    "entityType": "TEMPLATE",
+    "entityId": "id_iqpt70jmxi2402e",
+    "batchId": "id_3bnlb9umxi1ii9q",
+    "metadata": {
+      "title": "Presentation Template",
+      "phaseCategory": "SEMESTER_8",
+      "fileName": "Abasyn - BSCS-SE-  FYP Topic Presentation - Template (1) (1).pptx"
+    },
+    "timestamp": "2026-12-10T21:16:04.722Z"
+  },
+  {
+    "_id": "id_94yejsimxi24eed",
+    "id": "id_94yejsimxi24eed",
+    "createdAt": "2026-12-10T21:16:22.885Z",
+    "updatedAt": "2026-12-10T21:16:22.885Z",
+    "actorId": "id_w9gjkdkmuwshezy",
+    "actorName": "System Administrator",
+    "actorRole": "ADMIN",
+    "action": "CREATE_BATCH",
+    "entityType": "BATCH",
+    "entityId": "id_vqei1q6mxi24e9k",
+    "metadata": {
+      "name": "Fall 2026 Live Test",
+      "program": "BS Computer Science",
+      "academicYear": "2026-2027"
+    },
+    "timestamp": "2026-12-10T21:16:22.885Z"
+  },
+  {
+    "_id": "id_yo3pvppmxi24f1d",
+    "id": "id_yo3pvppmxi24f1d",
+    "createdAt": "2026-12-10T21:16:23.713Z",
+    "updatedAt": "2026-12-10T21:16:23.713Z",
+    "actorId": "id_w9gjkdkmuwshezy",
+    "actorName": "System Administrator",
+    "actorRole": "ADMIN",
+    "action": "ASSIGN_COORDINATOR",
+    "entityType": "ACADEMIC_ASSIGNMENT",
+    "entityId": "id_r31bapfmxi24eyy",
+    "batchId": "id_vqei1q6mxi24e9k",
+    "semesterNumber": 7,
+    "metadata": {
+      "userName": "Abdul Rehman",
+      "responsibility": "COORDINATOR",
+      "batchName": "Fall 2026 Live Test"
+    },
+    "timestamp": "2026-12-10T21:16:23.712Z"
+  },
+  {
+    "_id": "id_9zbnibhmxi24g7p",
+    "id": "id_9zbnibhmxi24g7p",
+    "createdAt": "2026-12-10T21:16:25.237Z",
+    "updatedAt": "2026-12-10T21:16:25.237Z",
+    "actorId": "id_fkx85fhmxi1jb68",
+    "actorName": "Abdul Rehman",
+    "actorRole": "COORDINATOR",
+    "action": "REGISTER_STUDENT",
+    "entityType": "STUDENT",
+    "entityId": "id_mvwm9l1mxi24g5b",
+    "batchId": "id_vqei1q6mxi24e9k",
+    "metadata": {
+      "registrationNo": "TEST-LIVE-01",
+      "name": "Zainab Test"
+    },
+    "timestamp": "2026-12-10T21:16:25.237Z"
+  },
+  {
+    "_id": "id_xlbb879mxi24gzl",
+    "id": "id_xlbb879mxi24gzl",
+    "createdAt": "2026-12-10T21:16:26.241Z",
+    "updatedAt": "2026-12-10T21:16:26.241Z",
+    "actorId": "id_fkx85fhmxi1jb68",
+    "actorName": "Abdul Rehman",
+    "actorRole": "COORDINATOR",
+    "action": "REGISTER_STUDENT",
+    "entityType": "STUDENT",
+    "entityId": "id_yxhic5wmxi24gx9",
+    "batchId": "id_vqei1q6mxi24e9k",
+    "metadata": {
+      "registrationNo": "TEST-LIVE-02",
+      "name": "Omar Test"
+    },
+    "timestamp": "2026-12-10T21:16:26.240Z"
+  },
+  {
+    "_id": "id_a1e38dtmxi24i5y",
+    "id": "id_a1e38dtmxi24i5y",
+    "createdAt": "2026-12-10T21:16:27.766Z",
+    "updatedAt": "2026-12-10T21:16:27.766Z",
+    "actorId": "id_ikbgh9umxi24g2t",
+    "actorName": "Zainab Test",
+    "actorRole": "STUDENT",
+    "action": "REGISTER_TEAM_REQUEST",
+    "entityType": "TEAM",
+    "entityId": "id_g2ptlvhmxi24hwb",
+    "batchId": "id_vqei1q6mxi24e9k",
+    "metadata": {
+      "teamCode": "FYP-2026-001",
+      "member1": "TEST-LIVE-01",
+      "member2": "TEST-LIVE-02"
+    },
+    "timestamp": "2026-12-10T21:16:27.766Z"
+  },
+  {
+    "_id": "id_lxy39p4mxi24j07",
+    "id": "id_lxy39p4mxi24j07",
+    "createdAt": "2026-12-10T21:16:28.855Z",
+    "updatedAt": "2026-12-10T21:16:28.855Z",
+    "actorId": "id_fkx85fhmxi1jb68",
+    "actorName": "Abdul Rehman",
+    "actorRole": "COORDINATOR",
+    "action": "CREATE_PORTALS",
+    "entityType": "BATCH",
+    "entityId": "id_vqei1q6mxi24e9k",
+    "batchId": "id_vqei1q6mxi24e9k",
+    "metadata": {
+      "activatedRequestsCount": 1
+    },
+    "timestamp": "2026-12-10T21:16:28.854Z"
+  },
+  {
+    "_id": "id_fuudlr8mxi24ore",
+    "id": "id_fuudlr8mxi24ore",
+    "createdAt": "2026-12-10T21:16:36.314Z",
+    "updatedAt": "2026-12-10T21:16:36.314Z",
+    "actorId": "id_ikbgh9umxi24g2t",
+    "actorName": "Zainab Test",
+    "actorRole": "STUDENT",
+    "action": "SUBMIT_PROPOSAL_TO_SUPERVISOR",
+    "entityType": "PROPOSAL",
+    "entityId": "id_rdmlrdpmxi24ooz",
+    "batchId": "id_vqei1q6mxi24e9k",
+    "semesterNumber": 7,
+    "metadata": {
+      "title": "Federated Learning Intrusion Detection for Smart Grid Sub-Stations",
+      "supervisorId": "id_fkx85fhmxi1jb68",
+      "similarityScore": 12,
+      "riskLevel": "LOW"
+    },
+    "timestamp": "2026-12-10T21:16:36.314Z"
+  },
+  {
+    "_id": "id_bmm6pc6mxi24wtp",
+    "id": "id_bmm6pc6mxi24wtp",
+    "createdAt": "2026-12-10T21:16:46.765Z",
+    "updatedAt": "2026-12-10T21:16:46.765Z",
+    "actorId": "id_xrzlspmmxi1l9ub",
+    "actorName": "Sohaib Maqsood",
+    "actorRole": "STUDENT",
+    "action": "RUN_AI_PROPOSAL_ANALYSIS",
+    "entityType": "PROPOSAL_DRAFT",
+    "entityId": "draft",
+    "metadata": {
+      "title": "Autonomous Drone Crop Disease Detection System",
+      "similarityScore": 90,
+      "riskLevel": "HIGH"
+    },
+    "timestamp": "2026-12-10T21:16:46.764Z"
+  },
+  {
+    "_id": "id_mbivh5lmxi253ev",
+    "id": "id_mbivh5lmxi253ev",
+    "createdAt": "2026-12-10T21:16:55.303Z",
+    "updatedAt": "2026-12-10T21:16:55.303Z",
+    "actorId": "id_xrzlspmmxi1l9ub",
+    "actorName": "Sohaib Maqsood",
+    "actorRole": "STUDENT",
+    "action": "RUN_AI_PROPOSAL_ANALYSIS",
+    "entityType": "PROPOSAL_DRAFT",
+    "entityId": "draft",
+    "metadata": {
+      "title": "Federated Learning Intrusion Detection for Smart Grid Sub-Stations",
+      "similarityScore": 97,
+      "riskLevel": "HIGH"
+    },
+    "timestamp": "2026-12-10T21:16:55.303Z"
+  },
+  {
+    "_id": "id_rsqsmbamxi25bqf",
+    "id": "id_rsqsmbamxi25bqf",
+    "createdAt": "2026-12-10T21:17:06.087Z",
+    "updatedAt": "2026-12-10T21:17:06.087Z",
+    "actorId": "id_fkx85fhmxi1jb68",
+    "actorName": "Abdul Rehman",
+    "actorRole": "COORDINATOR",
+    "action": "UPLOAD_FYP_TEMPLATE",
+    "entityType": "TEMPLATE",
+    "entityId": "id_e74g759mxi25a79",
+    "batchId": "id_3bnlb9umxi1ii9q",
+    "metadata": {
+      "title": "Thesis Reference Template",
+      "phaseCategory": "SEMESTER_8",
+      "fileName": "FYP MANAGEMENT SYSTE1.docx"
+    },
+    "timestamp": "2026-12-10T21:17:06.087Z"
+  },
+  {
+    "_id": "id_00tzl2vmxi25ek6",
+    "id": "id_00tzl2vmxi25ek6",
+    "createdAt": "2026-12-10T21:17:09.750Z",
+    "updatedAt": "2026-12-10T21:17:09.750Z",
+    "actorId": "id_xrzlspmmxi1l9ub",
+    "actorName": "Sohaib Maqsood",
+    "actorRole": "STUDENT",
+    "action": "RUN_AI_PROPOSAL_ANALYSIS",
+    "entityType": "PROPOSAL_DRAFT",
+    "entityId": "draft",
+    "metadata": {
+      "title": "Real-Time Urdu Sign Language Gesture-to-Speech Edge Translator",
+      "similarityScore": 12,
+      "riskLevel": "LOW"
+    },
+    "timestamp": "2026-12-10T21:17:09.749Z"
+  },
+  {
+    "_id": "id_gdt5a1jmxi25gdn",
+    "id": "id_gdt5a1jmxi25gdn",
+    "createdAt": "2026-12-10T21:17:12.107Z",
+    "updatedAt": "2026-12-10T21:17:12.107Z",
+    "actorId": "id_w9gjkdkmuwshezy",
+    "actorName": "System Administrator",
+    "actorRole": "ADMIN",
+    "action": "DELETE_BATCH",
+    "entityType": "BATCH",
+    "entityId": "id_vqei1q6mxi24e9k",
+    "metadata": {
+      "batchName": "Fall 2026 Live Test",
+      "program": "BS Computer Science",
+      "academicYear": "2026-2027",
+      "removedTeamsCount": 1,
+      "removedStudentsCount": 2
+    },
+    "timestamp": "2026-12-10T21:17:12.106Z"
+  }
+]
